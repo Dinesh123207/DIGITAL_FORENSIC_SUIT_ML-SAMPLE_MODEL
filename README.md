@@ -1,3 +1,28 @@
-# Sample Superstore Data Analysis (ML Sample Model)
+# Sample Superstore EDA — Forensic Suite ML Sample
 
-Exploratory data analysis notebook (`Analysis_of_Sample_superstore_DK_.ipynb`).
+## Detailed Summary
+
+Exploratory data analysis Jupyter Notebook (`Analysis_of_Sample_superstore_DK_.ipynb`) inspecting and visualizing Sample Superstore dataset patterns.
+
+## Architecture / Flow Diagram
+
+```mermaid
+flowchart LR
+  DATA["Sample Superstore Dataset"] --> NB["Analysis_of_Sample_superstore_DK_.ipynb"]
+  NB --> VIZ["Summary Statistics & Charts"]
+```
+
+## Process Flow
+
+```mermaid
+flowchart LR
+  A["1. Load dataset"] --> B["2. Clean & inspect columns"]
+  B --> C["3. Generate exploratory charts & insights"]
+```
+
+## Tech Stack
+
+| Layer | Technology |
+| :--- | :--- |
+| **Language** | Python |
+| **Environment** | Jupyter Notebook |
