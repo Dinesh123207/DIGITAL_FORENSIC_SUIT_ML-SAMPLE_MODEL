@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="DIGITAL_FORENSIC_SUIT_ML-SAMPLE_MODEL — Project Banner" />
+</p>
+
 # Sample Superstore EDA — Forensic Suite ML Sample
 
 ## Detailed Summary
